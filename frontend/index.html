@@ -8,6 +8,7 @@
     <link rel="shortcut icon" href="assets/img/logo/favicon.ico" type="image/x-icon">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
     <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/responsive.css">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 </head>
@@ -36,20 +37,38 @@
 
                 <!-- Header -->
                 <div class="header-main">
+
                     <div class="logo">
                         <img src="assets/img/logo/logo_elora.png" alt="ELORA.">
                     </div>
-                    <div class="search">
-                        <input type="search" class="input-search" id="input-search" placeholder="Buscar produtos...">
-                        <div class="icon-search">
+
+                    <nav class="main-nav">
+                        <ul>
+                            <li><a href="#">Início</a></li>
+                            <li><a href="#">Categorias</a></li>
+                            <li><a href="#">Novidades</a></li>
+                            <li><a href="#">Ofertas</a></li>
+                        </ul>
+                    </nav>
+
+                    <form class="search">
+                        <input type="search" class="input-search" placeholder="Buscar produtos..."
+                            aria-label="Buscar produtos">
+                        <button class="icon-search" type="submit" aria-label="Buscar">
                             <i class="fa-solid fa-magnifying-glass"></i>
-                        </div>
-                    </div>
+                        </button>
+                    </form>
+
                     <div class="paths">
                         <ul>
                             <li>
-                                <button type="button" aria-label="Acessar minha conta">
+                                <button type="button" aria-label="Minha conta">
                                     <i class="fa-regular fa-user"></i>
+                                </button>
+                            </li>
+                            <li>
+                                <button type="button" aria-label="Favoritos">
+                                    <i class="fa-regular fa-heart"></i>
                                 </button>
                             </li>
                             <li>
@@ -59,21 +78,121 @@
                             </li>
                         </ul>
                     </div>
+
                 </div>
 
-                <!-- Nav list -->
-                <nav>
-                    <ul>
-                        <li class="list-item"><a href="#">Inicio</a></li>
-                        <li class="list-item"><a href="#">Categoria</a></li>
-                        <li class="list-item"><a href="#">Novidades</a></li>
-                        <li class="list-item"><a href="#">Ofertas</a></li>
-                    </ul>
-                </nav>
+
             </header>
 
         </div>
     </section>
+
+    <main>
+        <!-- Banner principal -->
+        <section class="hero">
+
+            <div class="hero-content">
+                <span class="hero-subtitle">LIFESTYLE & ESSENTIALS</span>
+
+                <h1>
+                    Essenciais para
+                    viver melhor.
+                </h1>
+
+                <p>
+                    Descubra produtos que combinam com seu estilo
+                    e tornam cada momento especial.
+                </p>
+
+                <a href="#categorias" class="hero-button">
+                    Explorar coleção
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="hero-image">
+                <img src="assets/img/banners/banner-principal.png" alt="Seleção de produtos lifestyle da ELORA.">
+            </div>
+
+        </section>
+
+        <section class="benefits">
+            <div class="card-container">
+                <div class="card-content">
+
+                    <div class="card">
+                        <div class="logo-card">
+                            <i class="fa-solid fa-truck"></i>
+                        </div>
+                        <div class="info-card">
+                            <h3>Entrega para todo o Brasil</h3>
+                            <p>Com rapidez e segurança</p>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="logo-card">
+                            <i class="fa-regular fa-credit-card"></i>
+                        </div>
+                        <div class="info-card">
+                            <h3>Parcela em até 6x</h3>
+                            <p>Sem juros no cartão</p>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="logo-card">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <div class="info-card">
+                            <h3>Compra segura</h3>
+                            <p>Seus dados protegidos</p>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="logo-card">
+                            <i class="fa-solid fa-rotate"></i>
+                        </div>
+                        <div class="info-card">
+                            <h3>Troca facilitada</h3>
+                            <p>Até 7 dias após o recebimento</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="categories" id="categorias">
+            <div class="title-categories">
+                <h2>Nossas categorias</h2>
+            </div>
+
+            <div class="category-cards-content">
+                <article class="category-card">
+                    <img src="assets/img/categories/categoria-desk-setup.jpg" alt="Notebook em um espaço de trabalho">
+                    <h3>Desk Setup</h3>
+                </article>
+                <article class="category-card">
+                    <img src="assets/img/categories/categoria-acessorios.jpg" alt="Acessórios">
+                    <h3>Acessorios</h3>
+                </article>
+                <article class="category-card">
+                    <img src="assets/img/categories/categoria-papelaria.jpg" alt="Itens de decoração para casa">
+                    <h3>Papelaria</h3>
+                </article>
+                <article class="category-card">
+                    <img src="assets/img/categories/categoria-organizacao.jpg" alt="Produtos para bem-estar">
+                    <h3>Organização</h3>
+                </article>
+                <article class="category-card">
+                    <img src="assets/img/categories/categoria-lifestyle.jpg" alt="Acessórios de lifestyle">
+                    <h3>Lifestyle</h3>
+                </article>
+            </div>
+        </section>
+    </main>
 </body>
 
 </html>
